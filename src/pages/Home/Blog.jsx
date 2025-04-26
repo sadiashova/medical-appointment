@@ -16,13 +16,13 @@ const Blog = () => {
   </div>
 </div>
            <div tabIndex={0} className="collapse collapse-open bg-base-100 border-base-300 border">
-  <div className="collapse-title font-semibold">1. What is useState and how does it work in React?</div>
+  <div className="collapse-title font-semibold">3. What is a custom hook in React and when should you use one?</div>
   <div className="collapse-content text-sm">
-  Could useState be the way React lets us create and manage a piece of state (a variable that can change) inside a functional component, where calling the setter function causes the component to re-render with the updated state?
+  Could a custom hook be a JavaScript function that starts with "use" and allows us to extract and reuse logic between components, especially when multiple components need the same kind of behavior like form handling, fetching, or toggling?
   </div>
 </div>
            <div tabIndex={0} className="collapse collapse-open bg-base-100 border-base-300 border">
-  <div className="collapse-title font-semibold">1. What is useState and how does it work in React?</div>
+  <div className="collapse-title font-semibold">4. Difference between controlled and uncontrolled components? Which one is better?</div>
   <div className="collapse-content text-sm">
   Could useState be the way React lets us create and manage a piece of state (a variable that can change) inside a functional component, where calling the setter function causes the component to re-render with the updated state?
   </div>
