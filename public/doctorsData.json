@@ -1,0 +1,134 @@
+[
+  {
+    "image": "https://i.ibb.co.com/Dg4kwwfr/profile-photo-attractive-family-doc-600nw-1724693776.webp",
+    "name": "Dr. Anjali Mehta",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiology",
+    "experience": "12 years",
+    "registrationNumber": "DMC-12345",
+    "consultationFee": "₹800",
+    "availableDays": ["Monday", "Wednesday", "Friday"],
+    "hospitalName": "Apollo Heart Institute"
+  },
+  {
+    "image": "https://i.ibb.co.com/rKRH2jfm/360-F-297956690-OMym-V1-Msa-Wk-APYOe-VVLs-R6-B5-QD1jnp62.jpg",
+    "name": "Dr. John Smith",
+    "education": "MBBS, MS (Orthopedics)",
+    "speciality": "Orthopedic Surgery",
+    "experience": "8 years",
+    "registrationNumber": "MMC-67890",
+    "consultationFee": "₹600",
+    "availableDays": ["Tuesday", "Thursday", "Saturday"],
+    "hospitalName": "Fortis Orthopedic Center"
+  },
+  {
+    "image": "https://i.ibb.co.com/Ng5sVmsH/1674367212.png",
+    "name": "Dr. Priya Sharma",
+    "education": "MBBS, DNB (Pediatrics)",
+    "speciality": "Pediatrics",
+    "experience": "10 years",
+    "registrationNumber": "PMC-11223",
+    "consultationFee": "₹500",
+    "availableDays": ["Monday", "Wednesday", "Thursday"],
+    "hospitalName": "Rainbow Children's Hospital"
+  },
+  {
+    "image": "https://i.ibb.co.com/CsTrRySs/360-F-320523164-tx7-Rdd7-I2-XDTvv-Kfz2o-Ru-Rp-KOPE5z0ni.jpg",
+    "name": "Dr. Rahul Verma",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT",
+    "experience": "7 years",
+    "registrationNumber": "RMC-33445",
+    "consultationFee": "₹550",
+    "availableDays": ["Tuesday", "Friday"],
+    "hospitalName": "Max ENT Care"
+  },
+  {
+    "image": "https://i.ibb.co.com/HLwxmtrH/istockphoto-1425798958-612x612.jpg",
+    "name": "Dr. Aisha Khan",
+    "education": "MBBS, MD (Dermatology)",
+    "speciality": "Dermatology",
+    "experience": "9 years",
+    "registrationNumber": "AMC-55667",
+    "consultationFee": "₹700",
+    "availableDays": ["Monday", "Tuesday", "Thursday", "Saturday"],
+    "hospitalName": "Dermacure Skin Hospital"
+  },
+  {
+    "image": "https://i.ibb.co.com/xtGF6Bd7/ai-generative-portrait-of-confident-male-doctor-in-white-coat-and-stethoscope-standing-with-arms-cro.jpg",
+    "name": "Dr. Vikram Patel",
+    "education": "MBBS, MD (Psychiatry)",
+    "speciality": "Psychiatry",
+    "experience": "11 years",
+    "registrationNumber": "GMC-77889",
+    "consultationFee": "₹900",
+    "availableDays": ["Wednesday", "Friday", "Sunday"],
+    "hospitalName": "MindWell Psychiatry Clinic"
+  },
+  {
+    "image": "https://i.ibb.co.com/BVj6kN8R/portrait-of-young-female-doctor-isolated-on-blue-background-photo.jpg",
+    "name": "Dr. Neha Kapoor",
+    "education": "MBBS, MS (Ophthalmology)",
+    "speciality": "Ophthalmology",
+    "experience": "6 years",
+    "registrationNumber": "HMC-99001",
+    "consultationFee": "₹600",
+    "availableDays": ["Monday", "Wednesday", "Saturday"],
+    "hospitalName": "Sharp Vision Eye Hospital"
+  },
+  {
+    "image": "https://i.ibb.co.com/kz0MfnR/360-F-136187711-qe-BMOwk-Pd-Tg1d-CN8e5-TR1-Amdu-XDz60-Xn.jpg",
+    "name": "Dr. Ramesh Iyer",
+    "education": "MBBS, MS (General Surgery)",
+    "speciality": "General Surgery",
+    "experience": "15 years",
+    "registrationNumber": "KMC-22334",
+    "consultationFee": "₹1000",
+    "availableDays": ["Tuesday", "Thursday", "Friday"],
+    "hospitalName": "Global General Hospital"
+  },
+  {
+    "image": "https://i.ibb.co.com/DH7rzjk3/images.jpg",
+    "name": "Dr. Jane Doe",
+    "education": "MBBS, MD (Gynecology)",
+    "speciality": "Gynecology",
+    "experience": "13 years",
+    "registrationNumber": "BMC-44556",
+    "consultationFee": "₹750",
+    "availableDays": ["Monday", "Tuesday", "Thursday"],
+    "hospitalName": "Bloom Women's Hospital"
+  },
+  {
+    "image": "https://i.ibb.co.com/pvRwLPkN/portrait-handsome-male-doctor-stethoscope-600nw-2480850611.webp",
+    "name": "Dr. Arjun Singh",
+    "education": "MBBS, DM (Neurology)",
+    "speciality": "Neurology",
+    "experience": "14 years",
+    "registrationNumber": "SMC-66778",
+    "consultationFee": "₹950",
+    "availableDays": ["Wednesday", "Friday"],
+    "hospitalName": "NeuroPlus Specialty Center"
+  },
+  {
+    "image": "https://i.ibb.co.com/h5Sz2ZZ/muslim-malay-woman-doctor-in-hospital-with-copy-space-ai-generated-photo.jpg",
+    "name": "Dr. Sneha Roy",
+    "education": "MBBS, MD (Pulmonology)",
+    "speciality": "Pulmonology",
+    "experience": "9 years",
+    "registrationNumber": "CMC-88990",
+    "consultationFee": "₹700",
+    "availableDays": ["Monday", "Thursday", "Saturday"],
+    "hospitalName": "BreatheWell Lung Clinic"
+  },
+  {
+    "image": "https://i.ibb.co.com/Fkr6hTtQ/516b27678c97b8a5cfd5fe92c3dae7ed.jpg",
+    "name": "Dr. Manish Gupta",
+    "education": "MBBS, MS (Urology)",
+    "speciality": "Urology",
+    "experience": "10 years",
+    "registrationNumber": "NMC-10112",
+    "consultationFee": "₹850",
+    "availableDays": ["Tuesday", "Friday"],
+    "hospitalName": "UroCare Surgical Hospital"
+  }
+]
