@@ -28,9 +28,9 @@ const Blog = () => {
   </div>
 </div>
            <div tabIndex={0} className="collapse collapse-open bg-base-100 border-base-300 border">
-  <div className="collapse-title font-semibold">1. What is useState and how does it work in React?</div>
+  <div className="collapse-title font-semibold">5. Tell us something about useFormStatus() (explore and explain).</div>
   <div className="collapse-content text-sm">
-  Could useState be the way React lets us create and manage a piece of state (a variable that can change) inside a functional component, where calling the setter function causes the component to re-render with the updated state?
+  Could useFormStatus() be a hook (introduced in React Server Components and Next.js 13) that gives us real-time status of a form submission — like knowing if the form is "pending", "success", or "error" — so that we can show loaders, disable buttons, or handle errors smartly during server actions?
   </div>
 </div>
         </div>
